@@ -9,5 +9,5 @@ git clone https://github.com/ocni-dtu/livestock_linux.git
 ```
 ### Anaconda Environment
 ```
-conda env create s123455/livestock
+conda env create s123455/livestock_ubuntu
 ```

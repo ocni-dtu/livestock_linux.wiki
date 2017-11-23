@@ -11,3 +11,7 @@ git clone https://github.com/ocni-dtu/livestock_linux.git
 ```
 conda env create s123455/livestock_ubuntu
 ```
+### PIP Install
+```
+pip install livestock_linux
+```
